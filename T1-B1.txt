@@ -1,0 +1,97 @@
+Cơ chế web, DevTools và nền HTML 
+
+1. Từ URL đến trang web
+https://game.example:443/tin-tuc?trang=2#su-kien
+1. https:// -> giao thức 
+2. game.example: -> tên miền 
+3. 443/ -> cổng
+4. tin-tuc? -> đường dẫn 
+5. trang=2 -> tham số truy vấn 
+6. su-kien -> mảng
+
+Trình tự:
+DNS tra IP -> mở kết nối -> bắt tay TLS (kiểm chứng chỉ, lập kênh mã hóa) -> gửi yêu cầu -> nhận phản hồi -> dựng cây DOM -> tải thêm CSS, JS, ảnh -> vẽ trang
+
+Các phương thức: 
+GET -> lấy dữ liệu, không làm thay đổi 
+POST -> gửi, tạo mới (đăng ký, đăng nhập)
+PUT, PATCH -> sửa toàn bộ, sửa một phần 
+DELETE -> xóa 
+
+Mã:
+200 ổn
+301 chuyển hướng
+304 dùng bản lưu
+400 yêu cầu sai 
+401 chưa xác thực 
+403 không đủ quyền
+404 không thấy 
+429 gửi quá nhiều 
+500 máy chủ lỗi
+
+2. DevTools
+3. Nền HTML 
+Phần tử khối (h1, p, ul) chiếm cả hàng
+Trong dòng (a, strong span) nằm cùng hàng.
+
+
+Câu hỏi:
+C1: Vì sao mật khẩu không được gửi bằng GET
+Trả lời: GET nằm trên ỦL, dễ bị lưu trong lịch sử trình duyệt 
+C2: POST nó tự mã hóa dữ liệu không
+Trả lời: Không 
+C3: 401 khác với 403 như thế nào
+Trả lời: 401 chưa biết bạn là ai, 403 biết người đó nhưng không cho phép
+C4: Người chơi sửa số xu bằng DevTools có nguyên hiểm không
+Trả lời: Không
+C5: Có HTTPS (chứng chỉ) thì web đó có đáng tin không
+Trả lời: không 
+
+
+Bài tập 
+Câu 1: Phân tích https://shop.example/vat-pham?loai=kiem&gia=100#moi. 
+Câu 2: Tìm lỗi -> có 5 lỗi
+
+
+<html>
+<title>Game</title>
+<body>
+  <h1>Game<h1>
+  <p><strong>Hay</p></strong>
+  <img src="a.jpg">
+</body>
+
+Thiếu DOCTYPE
+Thiếu head
+Thiếu </h1>
+Sai thẻ đóng
+thiếu </html>
+
+Câu 3: Viết trang "Bảo trì" 
+có tiêu đề, thời than mở lại, 
+liên kết email
+
+
+h1,p
+hr
+form 
+    <lable for ="user"> Tên .... 
+    <input type="text" id="user" placeholder = "..." required br
+    minlength = "6" required br
+
+    input type="checkbox" id = "remember"
+    lable for="remember"> Ghi nhớ đăng nhập </lable> <br>
+
+    <button type="submit"> đăng nhập </button>
+                reset
+    
+    <p>
+
+    <a href="#"> Quên mật khẩu </a>
+    chưa có tài khoản....
+    </p>
+hr
+
+<P><i> Hỗ trợ kỹ thuật..... </i></p>
+</body>
+</html>
