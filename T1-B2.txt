@@ -1,0 +1,71 @@
+BUỔI 2
+HTML ngữ nghĩa, website nhiều trang và khả năng tiếp cận 
+Phần 1: Các thẻ ngữ nghĩa
+    Header và Footer
+    Header là phần mở đầu, footer là phần kết. Dùng cho cả trang hoặc một thư mục nhỏ như bài viết. 
+    Header thứ mà người xem thấy, nằm trong body còn head là thông tin ẩn
+    
+    <nav>
+    nhóm liên kết điều hướng chính, thường menu. Không phải lk nào cũng nằm trong nav
+
+    <ul> là danh sách không số 
+    <li> một mục
+    <a> là thẻ liên kết
+    <href> là đích đến
+
+    <main>
+    là cái chứa riêng nội dung của trang này. 
+    Header, menu, footer lặp lại ở mọi trang nên không nằm trong main. Mỗi trang chỉ 1 main
+
+    <section>
+    Một chủ đề, nên có tiêu đề 
+    ví dụ: "chiến đấu", "cửa hàng"
+
+    article
+    Nội dung tách ra đăng nơi khác vẫn hiểu được: một bản tin, một bình luận
+
+    aside
+    Nội dung phụ, bỏ đi thì bài chính vẫn đủ: sự kiện, liên kết liên quan
+    
+    figure và figcaption
+    figure gom hình với chú thích
+    figcation là chú thích ai cũng đọc
+
+    div và span
+    div là khối (chiếm cả hàng)
+    span nằm trong dòng chữ
+    Chỉ dùng khi không còn thẻ nào phù hợp, thường dùng để trang trí 
+
+Phần 2 Đường dẫn
+anh/a.jpg -> từ chổ đang đứng, vao anh -> viết trong index.HTML
+../anh/a.jpg -> ra một cấp, vao anh -> tệp nằm sâu một cấp
+../../anh/a.jpg -> ra hai cấp, vap anh 
+/anh/a.jpg -> từ gốc website, vao anh -> web chạy qua máy chủ
+
+Phần 3 Tiếp cận 
+Người khiến thị dùng trình đọc màn hình đọc trang thành tiếng
+
+Phần 4 SEO 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tin mới nhất của Vương Quốc Rồng">
+  <title>Tin tức - Vương Quốc Rồng</title>
+</head>
+
+charset: đọc đúng tiếng Việt
+viewport: vừa màn hình điện thoại
+description: tóm tắt, công cụ tìm kiếm có thể hiện dưới tiêu điều
+title: tên trên tab, mỗi trang một khác
+
+
+C1: section, article hay div chọn thế nào
+TL: section: chủ đề có tiêu đề trang    
+    article: cắt ra riêng nhưng vẫn hiểu được
+    div: dùng để trang trí
+
+C2: Một trang có được nhiều header không
+TL: được
+
+
+
