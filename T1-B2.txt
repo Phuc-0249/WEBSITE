@@ -67,5 +67,38 @@ TL: section: chủ đề có tiêu đề trang
 C2: Một trang có được nhiều header không
 TL: được
 
+Phần 5: BÀI TẬP 
+Bài 1: 
+<div id="top"><div>Rồng</div><div><a href="index.html">Home</a></div></div>
+<div><div>Tin mới</div><div>Mở máy chủ.</div></div>
+
+Bài 2:
+Có index.html, anh/a.jpg, tin/2027/bai.html. 
+Từ bai.html, viết đường dẫn đến ảnh và trang chủ.
+
+<img src = "..." alt=" Ảnh minh học bản tin">
+<a href ="..." > Trang chủ </a>
+
+du-an-game/
+  index.html
+  anh/a.jpg
+  tin/2027/bai.html
+
+
+Bài 3:
+Gỡ lỗi 
+
+<h1>Tin tức</h1>
+<h4 id="tin">Bảo trì</h4>
+<img src="anh/rong.svg">
+<a href="#tin">bấm vào đây</a>
+<h4 id="tin">Sự kiện</h4>
+
+<h1>Tin tức</h1>
+<h2 id="tin-1">Bảo trì</h2>
+<img src="anh/rong.svg" alt="Anh rong bay">
+<a href="#tin-1">Xem lịch bảo trì</a>
+<h2 id="tin-2">Sự kiện</h2>
+
 
 
