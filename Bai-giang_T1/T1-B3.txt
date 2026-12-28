@@ -56,7 +56,7 @@ placeholder chỉ là chữ gợi ý, gõ vào là mất, không thay được l
 Các thuộc tính kiểm tra 
 <input name = "ten" required>
 <input name ="matkhau" type = "password" minlenght ="12" maxlength="100">
-<input name = "ten2" pattern ="[a-z0-9]{4,20}" title = "4 đến 20">
+<input name = "ten2" pattern ="[a-z0-9_]{4,20}" title = "4 đến 20">
 
 required -> bắt buộc nhập
 minlenght, maxlength -> độ dài tối thiểu, tối đa
@@ -112,3 +112,25 @@ table làm gì
         </tr>
     </tbody>
 </table>
+
+
+Câu hỏi
+C1: id và name khác nhau như nào?
+TL: name là dữ liệu gửi lên máy chủ, id nhận diện trên trang 
+
+C2: type="password" có mã hóa mật khẩu không
+TL: Không, chỉ che ký tự
+
+C3: form đăng nhập dùng get thì sao 
+TL: mật khẩu hiện URL, dễ bị lưu lại tỏng lịch sử và nhật ký 
+
+C4: placeholder có thay được lable không
+TL: Không
+
+C5: vì sao đăng ký dùng autocomplete="new-password"
+TL: để trình quản lý gợi ý mạnh khẩu mạnh
+
+
+Bài 1: form đăng ký
+Đề: Tên 4-20 ký tự, email, mật khẩu từ 12 ký tự, nhập lại, đồng ý điều khoản
+
