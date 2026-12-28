@@ -1,0 +1,66 @@
+Ôn tập
+Header -> phần mở đầu
+nav -> chứa menu chính 
+footer -> phần kết
+
+form đăng nhập đặt trong thẻ nào > main
+
+Biểu mẫu
+form -> gom các ô nhập thành một gói và gửi đi khi bấm nút.
+<form action = "dang-nhap" method = "post">
+    action: gửi đến đâu
+    method: gửi bằng cách nào 
+</form>
+
+<form action="tin-tuc.html" method="get">
+  <label for="q">Tìm tin</label>
+  <input id="q" name="q">
+  <button type="submit">Tìm</button>
+</form>
+
+input -> ô để người dùng nhập (không có thẻ đóng)
+<input type="text" name = "ten">
+<input type="password" name = "matkhau">
+<input type="checkbox" name = "nhantin">
+<input type="email" name = "email">
+<input type="number" name = "tuoi" min="16" max ="100">
+<input type="date" name = "ngaysinh">
+
+text -> chữ thường
+password -> che ký tự (không mã hóa)
+checkbox -> tích hoặc bỏ
+email -> kiểm tra dạng email, điện thoại hiện phím @
+number -> chỉ nhập số 
+date -> chọn ngày
+
+chọn một trong nhiều: dùng radio cùng name
+<lable><input type ="radio" name ="lop" value ="chien-binh" checked> Chiến binh </label>
+<lable><input type ="radio" name ="lop" value ="phap-su" checked> Pháp sư </label>
+
+name và id là gì ?
+name -> tên của dữ liệu gửi đi: áy chủ nhận tendangnhap=... không có name thì ô đó không được gửi 
+id -> để nhận diện phần tử trên trang
+
+label là gì ?
+Nhãn của ô nhập, for phải trùng ì của ô, bấn vào chữ là con trỏ nhảy vào ô, trình đọc màn hình đọc đúng tên ô 
+
+Cách 1: nối bằng for và id
+<label for ="ten"> Tên đăng nhập </label>
+<input id ="ten" name ="ten">
+
+Cách 2: bọc ô nhập bên trong
+<label><input type = "checkbox" name ="DongY"> Tôi đồng ý </label>
+
+placeholder chỉ là chữ gợi ý, gõ vào là mất, không thay được lable
+
+Các thuộc tính kiểm tra 
+<input name = "ten" required>
+<input name ="matkhau" type = "password" minlenght ="12" maxlength="100">
+<input name = "ten2" pattern ="[a-z0-9]{4,20}" title = "4 đến 20">
+
+required -> bắt buộc nhập
+minlenght, maxlength -> độ dài tối thiểu, tối đa
+pattern -> khuôn mẫu: chữ thường, số, gạch dưới, dài 4-20 
+title -> lời nhắc khi sai khuôn 
+autocomplete -> giúp trình duyệt điền hoặc gợi ý mật khẩu
+
