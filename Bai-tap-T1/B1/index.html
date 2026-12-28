@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng nhập</title>
+</head>
+<body>
+  <!-- Tiêu đề và giới thiệu -->
+  <h1>Đăng nhập hệ thống</h1>
+  <p>Vui lòng nhập tài khoản và mật khẩu để tiếp tục.</p>
+
+  <hr>
+
+  <!-- Form đăng nhập -->
+  <form>
+    <label for="user">Tên đăng nhập hoặc Email:</label><br>
+    <input type="text" id="user" placeholder="Ví dụ: nguyenvana@gmail.com" required><br><br>
+
+    <label for="pass">Mật khẩu:</label><br>
+    <input type="password" id="pass" placeholder="Nhập ít nhất 6 ký tự" minlength="6" required><br><br>
+
+    <!-- Tùy chọn ghi nhớ -->
+    <input type="checkbox" id="remember">
+    <label for="remember">Ghi nhớ đăng nhập</label><br><br>
+
+    <!-- Các nút thao tác -->
+    <button type="submit">Đăng nhập</button>
+    <button type="reset">Nhập lại</button>
+  </form>
+
+  <!-- Liên kết hỗ trợ -->
+  <p>
+    <a href="#">Quên mật khẩu?</a> |
+    <a href="#">Chưa có tài khoản? Đăng ký ngay</a>
+  </p>
+
+  <hr>
+
+  <!-- Ghi chú cuối trang -->
+  <p><i>Hỗ trợ kỹ thuật: support@example.com</i></p>
+</body>
+</html>
