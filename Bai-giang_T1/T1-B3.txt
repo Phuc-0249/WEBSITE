@@ -134,3 +134,8 @@ TL: để trình quản lý gợi ý mạnh khẩu mạnh
 Bài 1: form đăng ký
 Đề: Tên 4-20 ký tự, email, mật khẩu từ 12 ký tự, nhập lại, đồng ý điều khoản
 
+Bài 2: Form đăng nhập
+Đề: ô tên, ô mật khẩu, nút đăng nhập, liên kết sang trang đăng ký 
+
+Bài 3: Trang tài khoản
+Đề: Hiện tên, xu, vàng và 3 giao dịch. Không hiện mật khẩu 
