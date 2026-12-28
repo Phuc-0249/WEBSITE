@@ -64,3 +64,51 @@ pattern -> khuôn mẫu: chữ thường, số, gạch dưới, dài 4-20
 title -> lời nhắc khi sai khuôn 
 autocomplete -> giúp trình duyệt điền hoặc gợi ý mật khẩu
 
+button là gì ?
+<button type ="submit"> Đăng nhập </button> -> gửi form 
+<button type ="reset"> Xóa hết </button> -> trả form về ban đầu 
+<button type ="button> Xem mật khẩu </button> -> chờ JavaScript
+
+Một form đầy đủ và giải thích 
+
+<form action ="/dang-nhap" method ="post">              -> gói gửi điền
+    <p>                                                 -> một hàng
+        <label for ="ten"> Tên đăng nhập </label>       -> Nhãn
+        <input id ="ten" name ="ten" required>          -> ô bắt buộc nhập
+    </p>
+    <p>
+        <lable for ="mk"> Mật khẩu </label>
+        <input id = "mk" name = "matkhau" type ="password" required> 
+    </p>
+    <button type = "submit"> Đăng nhập </button>        ->  nút gửi đi
+</form>
+
+Hiển thị thông tin tài khoản
+dl, dt, dd làm gì 
+dl -> danh sách cặp "tên - giá trị"
+dt -> là tên
+dd -> giá trị
+
+<dl>
+    <dt> Xu </dt> <dd> 1250 </dd>
+    <dt> Vàng </dt> <dd> 50 </dd> 
+</dl>
+
+table làm gì 
+-> Hiên thị dữ liệu có hàng và cột, không dùng để dàn bố cục
+
+<table>
+    <caption> Lịch sử xu </caption>
+    <thead>
+        <tr>
+            <th scope = "col" > Ngày </th>
+            <th scope = "col" > Xu </th>
+        </tr>:
+    </thead>
+    <tbody>
+        <tr>
+        <td>10/01</td>
+        <td>+100</td>
+        </tr>
+    </tbody>
+</table>
