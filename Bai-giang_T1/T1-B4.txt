@@ -1,0 +1,50 @@
+Buổi 4: CSS, mô hình hộp, Flexbox và Responsive
+
+1. CSS là gì và gắn vào đâu 
+HTML -> đây là cái gì 
+CSS -> nó trông như thế nào 
+
+<head>
+<link rel ="stylesheet" href ="css/style.css"
+</head>
+
+Link nối trang với tệp CSS
+rel = "stylesheet" -> cho biết đó là tệp trang trí 
+
+h1 {  -> bộ chọn: trang trí cho ai
+    color: #3ed095; -> thuộc tính: giá trị
+    font-size: 2rem;
+}
+
+Bài tập 1: tạo css/style.css nối vào index.html, cho đoạn văn màu xanh dương
+
+2. Bộ chọn
+Thẻ          -> p {}                    -> mọi đoạn văn
+Class          -> .the {}                 -> phần tử có class="the"
+ID           -> #menu {}                -> phần tử có id="menu"
+Con cháu     -> nav, a {}               -> liên kết nằm trong nav
+Nhiều bộ     -> h1, h2 {}               -> cả 2
+Thuộc tính   -> a[aria-current="page] {} -> liên kết trang hiện tại 
+Trạng thái   -> a:hover {}              -> Khi rê chuột
+
+Ví dụ 
+<p class = "canh-bao"> Máy chủ sắp bảo trì </p>
+.canh-bao {color: #844892; font-size: bold; }
+
+Bài tập 2: Liên kết trong menu gạch chân khi rê chuột
+
+3. Độ ưu tiên và kế thừa
+Khi nhiều quy tắc mẫu thuẫn: style"..." trong thẻ mạnh nhất, rồi ID, rồi class, rồi tới tên thẻ 
+Bằng nhau hết thì quy tắc viết sau thắng 
+
+<p id="a" class="ghi"> Xin chào </p>
+
+p {color: red;}
+.ghi {color: blue; }
+#a {color: green; }
+
+Kế thừa: một thuộc tính như color, font-famaly truyền từ cha xuống con; margin, border thì không
+
+Bài tập: đặt phông chữ cho cả trang bằng 1 quy tắt
+
+
