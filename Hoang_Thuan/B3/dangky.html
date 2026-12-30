@@ -1,0 +1,30 @@
+Tên 4-20 ký tự, email, mật khẩu từ 12 ký tự, nhập lại, đồng ý điều khoản
+
+<main>
+    <h1>Đăng ký tài khoản</h1> 
+    <form action="dangky" method="post" >
+    <p>
+     <label for="ten"> Tên đăng nhập</label>
+     <input id="ten" name ="ten" type="text" required ="username" pattern="[a-z0-9_]{4,20}" title="4 đến 20 ký tự: Thanh@2001">
+    </p>
+    <p>
+     <label for="email"> Gmail</label>
+     <input id="email" name ="email" type="email" required ="email">
+    </p>
+    <p>
+     <label for="password"> Mật khẩu </label>
+     <input id="password" name="password" type="password" required minlength="12" autocomplete="new-password">
+    </p>
+    <p>
+     <label for="mk"> Nhập lại mật khẩu </label>
+     <input id="mk" name="nhaplai" type="password" required minlength="12" autocomplete="new-password">
+    </p>
+    <P>
+        <label><input type="checkbox" name="dongy" required> Tôi đồng ý điều khoản </label>
+    </P>
+    <button type="submit"> Tạo tài khoản</button>
+    </form>
+    <p>
+        Đã có tài khoản? <a href="dangnhap.html">Đăng nhập</a>
+    </p>
+</main>
