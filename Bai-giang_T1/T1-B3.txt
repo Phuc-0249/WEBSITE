@@ -139,3 +139,10 @@ Bài 2: Form đăng nhập
 
 Bài 3: Trang tài khoản
 Đề: Hiện tên, xu, vàng và 3 giao dịch. Không hiện mật khẩu 
+
+
+BÀI LÀM BÙ
+Câu 1: đặt dang-ky.html, dang-nhap.html, tai-khoan.html cùng thư mục; thêm Đăng ký, Đăng nhập vào menu của mọi trang.
+Câu 2: tạo doi-mat-khau.html đủ header, main, footer; hỏi mật khẩu cũ, mới, nhập lại. Thêm liên kết đến nó từ trang tài khoản.
+Câu 3: trong tai-game.html thêm mục nhắc người chơi đăng ký trước khi tải.
+Câu 4: đổi danh sách cấu hình (buổi 2) thành bảng hai cột. 
